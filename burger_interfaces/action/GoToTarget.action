@@ -1,0 +1,11 @@
+# Goal
+float64 x
+float64 y
+---
+# Result
+string reason
+float64 final_distance
+float64 obstacle_distance
+---
+# Feedback
+float64 remaining_distance
